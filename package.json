@@ -1,5 +1,5 @@
 {
-  "name": "cadence",
+  "name": "stunning-guacamole",
   "version": "1.0.0",
   "description": "",
   "license": "ISC",
@@ -7,6 +7,7 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
+    "start": "ts-node src/index.ts",
     "test": "jest"
   },
   "dependencies": {
@@ -20,7 +21,8 @@
     "@typescript/native-preview": "^7.0.0-dev.20260401.1",
     "dotenv": "^17.4.0",
     "jest": "^30.3.0",
-    "ts-jest": "^29.4.9"
+    "ts-jest": "^29.4.9",
+    "ts-node": "^10.9.2"
   },
   "engines": {
     "node": "24.14.0"

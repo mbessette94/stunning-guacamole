@@ -30,7 +30,8 @@ const TestCaseSchema = z.object({
 });
 
 describe('PreopSchedulingTriage', () => {
-  const openAiClient = new OpenAiClient(true);
+  const useDiskResultCache = process.env.OPENAI_RESULT_CACHE === 'true';
+  const openAiClient = new OpenAiClient(useDiskResultCache);
   const antiCoagulantService = new AntiCoagulantService();
 
   const fileLines = fs.readFileSync(path.join(__dirname, '../data/patient_sample_50.jsonl'), 'utf-8');
