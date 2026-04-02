@@ -52,10 +52,7 @@ export const IssueParts = {
   },
 } as const;
 
-export interface Evidence {
-  source: string;
-  details: string;
-}
+export type Evidence = z.infer<typeof EvidenceSchema>;
 
 export interface DetectedIssue {
   category: IssueCategory;
@@ -63,97 +60,31 @@ export interface DetectedIssue {
   evidence: Evidence;
 }
 
-export interface Name {
-  given: string;
-  family: string;
-}
+export type Name = z.infer<typeof NameSchema>;
 
-export interface Patient {
-  id: string;
-  mrn: string;
-  name: Name;
-  dob: string;
-  sex: string;
-}
+export type Patient = z.infer<typeof PatientSchema>;
 
-export interface Procedure {
-  case_id: string;
-  procedure_type: string;
-  procedure_risk: string | null;
-  procedure_date: string | null;
-  is_elective: boolean;
-  location: string;
-}
+export type Procedure = z.infer<typeof ProcedureSchema>;
 
-export interface Vital {
-  type: string;
-  systolic?: number;
-  diastolic?: number;
-  value_f?: number;
-  date: string;
-  source: string;
-}
+export type Vital = z.infer<typeof VitalSchema>;
 
-export interface Lab {
-  id: string;
-  code: string;
-  display: string;
-  effective_at: string;
-  status: string;
-  source: string;
-}
+export type Lab = z.infer<typeof LabSchema>;
 
-export interface Medication {
-  name: string;
-  active: boolean | null;
-}
+export type Medication = z.infer<typeof MedicationSchema>;
 
-export interface Condition {
-  name: string;
-  active: boolean;
-}
+export type Condition = z.infer<typeof ConditionSchema>;
 
-export interface Document {
-  doc_id: string;
-  type: string;
-  date: string;
-  author: string;
-  text: string;
-}
+export type Document = z.infer<typeof DocumentSchema>;
 
-export interface Metadata {
-  submission_received_at: string;
-  source_system: string;
-}
+export type Metadata = z.infer<typeof MetadataSchema>;
 
-export interface Submission {
-  patient: Patient;
-  procedure: Procedure;
-  vitals: Vital[];
-  labs: Lab[];
-  medications: Medication[];
-  conditions: Condition[];
-  documents: Document[];
-  metadata: Metadata;
-}
+export type Submission = z.infer<typeof SubmissionSchema>;
 
-export interface ExpectedIssue {
-  category: string;
-  description: string;
-  evidence: Evidence;
-}
+export type ExpectedIssue = z.infer<typeof ExpectedIssueSchema>;
 
-export interface ExpectedOutput {
-  decision: Decision;
-  issues: ExpectedIssue[];
-  explanation: string;
-}
+export type ExpectedOutput = z.infer<typeof ExpectedOutputSchema>;
 
-export interface Input {
-  case_id: string;
-  submission: Submission;
-  expected_output?: ExpectedOutput;
-}
+export type Input = z.infer<typeof InputSchema>;
 
 export const EvidenceSchema = z.object({
   source: z.string(),
@@ -186,7 +117,10 @@ export const VitalSchema = z.object({
   type: z.string(),
   systolic: z.number().optional(),
   diastolic: z.number().optional(),
-  value_f: z.number().optional(),
+  value_f: z
+    .number()
+    .optional()
+    .transform((val) => val?.toFixed(1)),
   date: z.string(),
   source: z.string(),
 });
@@ -241,7 +175,7 @@ export const ExpectedIssueSchema = z.object({
 });
 
 export const ExpectedOutputSchema = z.object({
-  decision: z.nativeEnum(Decision),
+  decision: z.enum(Decision),
   issues: z.array(ExpectedIssueSchema),
   explanation: z.string(),
 });

@@ -1,4 +1,5 @@
 import { OpenAI } from 'openai';
+import { zodResponseFormat } from 'openai/helpers/zod.js';
 import pLimit from 'p-limit';
 import { z } from 'zod';
 import { DiskMap } from './test_util/disk-map';
@@ -21,11 +22,13 @@ const DocumentTypeSchema = z.object({
 
 export type DocumentType = z.infer<typeof DocumentTypeSchema>;
 
+export class NeedToRetryError extends Error {}
+
 export class OpenAiClient {
   private readonly diskCache: Promise<DiskMap<string, DocumentType[]> | undefined> = Promise.resolve(undefined);
   private readonly cache: WeakMap<Object, Promise<Object>> = new WeakMap();
   private readonly client: OpenAI;
-  private readonly semaphore = pLimit(5);
+  private readonly semaphore = pLimit(1);
 
   constructor(testCacheOnDisk = false) {
     if (testCacheOnDisk) {
@@ -76,12 +79,15 @@ export class OpenAiClient {
             content: JSON.stringify(documents),
           },
         ],
-        response_format: { type: 'json_object' },
+        response_format: zodResponseFormat(z.object({ records: z.array(DocumentTypeSchema) }), 'document_classification'),
       });
 
-      console.log('OpenAI response:', response.choices[0].message.content);
-
       const documentTypes = JSON.parse(response.choices[0].message.content as any).records as DocumentType[];
+
+      if (!documentTypes) {
+        throw new NeedToRetryError('OpenAI response did not contain valid JSON');
+      }
+
       maybeCache?.set(JSON.stringify(documents), documentTypes);
       return documentTypes;
     } catch (error) {

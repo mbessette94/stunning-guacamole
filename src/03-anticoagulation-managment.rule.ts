@@ -18,9 +18,27 @@ export class AnticoagulationManagementRule implements RuleEngine {
       };
     }
 
-    const documents = await this.openAiClient.determineDocumentTypes(input.documents);
+    const culpritMed = input.medications.findIndex((med, idx) => med.active === null && anticoagulantIndexes.includes(idx));
 
-    const noMedsDoc = documents.find((doc) => doc.type === 'NO_PLAN_ANTICOAGULATION_MENTIONED');
+    if (culpritMed !== -1) {
+      const medication = input.medications[culpritMed];
+      return {
+        decision: 'NEEDS_FOLLOW_UP',
+        issues: [
+          {
+            ...IssueParts.UNKNOWN_ANTICOAG_STATUS,
+            evidence: {
+              source: `medications[${culpritMed}]`,
+              details: `Medication ${medication.name} has active=null; cannot determine if currently taking`,
+            },
+          },
+        ],
+      };
+    }
+
+    const documentTypes = await this.openAiClient.determineDocumentTypes(input.documents);
+
+    const noMedsDoc = documentTypes.find((doc) => doc.type === 'NO_PLAN_ANTICOAGULATION_MENTIONED');
 
     if (noMedsDoc) {
       const originalDoc = input.documents.findIndex((doc) => doc.doc_id === noMedsDoc.doc_id);
@@ -38,7 +56,7 @@ export class AnticoagulationManagementRule implements RuleEngine {
       };
     }
 
-    const anticoagPlanDoc = documents.find((doc) => doc.type === 'PERIOPERATIVE_ANTICOAGULATION_MANAGEMENT_PLAN');
+    const anticoagPlanDoc = documentTypes.find((doc) => doc.type === 'PERIOPERATIVE_ANTICOAGULATION_MANAGEMENT_PLAN');
 
     if (!anticoagPlanDoc) {
       return {

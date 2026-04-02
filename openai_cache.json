@@ -1,0 +1,935 @@
+[
+  [
+    "[{\"doc_id\":\"c92f23f5-bc1f-54cb-911f-c719bc7df37b\",\"type\":\"History and Physical\",\"date\":\"2026-02-19\",\"author\":\"Danielle Rivera, APRN\",\"text\":\"HISTORY AND PHYSICAL: pre-op evaluation complete for planned procedure. Procedure date target: 2026-03-01.\"},{\"doc_id\":\"bdb55172-db02-5721-a48e-81b81b300312\",\"type\":\"Preop Pre-anesthesia Evaluation [PDF]\",\"date\":\"2026-01-30\",\"author\":\"Brian N. Murphy, MSN, NP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"ffd06a2d-6fc3-5243-9189-6054e87f1c86\",\"type\":\"Surgical Consent\",\"date\":\"2026-02-23\",\"author\":\"Brian O'Connor, DO\",\"text\":\"Electronic consent obtained and signed by patient for procedure.\"},{\"doc_id\":\"43d8b80c-0050-5954-a60a-4964b07f0ae3\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-02-25\",\"author\":\"Sarah Murphy, DNP, FNP-BC\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"},{\"doc_id\":\"0e230e4e-469c-503f-9ad7-9ce6d086ab84\",\"type\":\"Perioperative Medication Plan\",\"date\":\"2026-02-22\",\"author\":\"Stephanie Rodriguez, DO\",\"text\":\"Patient takes apixaban for atrial fibrillation. Follow up with cardiology for peri-op recommendations.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "c92f23f5-bc1f-54cb-911f-c719bc7df37b"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "bdb55172-db02-5721-a48e-81b81b300312"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "ffd06a2d-6fc3-5243-9189-6054e87f1c86"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "43d8b80c-0050-5954-a60a-4964b07f0ae3"
+      },
+      {
+        "type": "NO_PLAN_ANTICOAGULATION_MENTIONED",
+        "doc_id": "0e230e4e-469c-503f-9ad7-9ce6d086ab84"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"64856c30-0162-5b84-87ab-47b1b4ffa750\",\"type\":\"H&P Note\",\"date\":\"2026-02-20\",\"author\":\"Danielle Natarajan, DO\",\"text\":\"H&P completed; patient reviewed in pre-anesthesia clinic. Procedure date target: 2026-03-02.\"},{\"doc_id\":\"c36ac41e-58a2-5c54-977c-6304f096cd75\",\"type\":\"PREOP - Pre-op H and P\",\"date\":\"2026-01-30\",\"author\":\"Megan Kim, APRN, FNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"331ea689-3b48-5494-ad55-9be91db2d2dc\",\"type\":\"Procedure Consent Form\",\"date\":\"2026-02-24\",\"author\":\"Priya I. O'Connor, DNP, AGPCNP-BC\",\"text\":\"Patient reviewed risks/benefits and signed surgical consent.\"},{\"doc_id\":\"71fc916f-d0a6-5945-ab4b-52b1b6f52b8e\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-02-26\",\"author\":\"Courtney Nguyen, NP\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "64856c30-0162-5b84-87ab-47b1b4ffa750"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "c36ac41e-58a2-5c54-977c-6304f096cd75"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "331ea689-3b48-5494-ad55-9be91db2d2dc"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "71fc916f-d0a6-5945-ab4b-52b1b6f52b8e"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"d75efd8b-aa20-5530-9655-d5276c5bd4aa\",\"type\":\"Preop History and Physical Examination (external)\",\"date\":\"2026-02-22\",\"author\":\"Sarah N. Patel, PMHNP-BC\",\"text\":\"HPI: pre-op evaluation. PMH reviewed. ROS negative. PE documented. Procedure date target: 2026-03-04.\"},{\"doc_id\":\"534e01b0-2ce4-5f2a-ab2d-d1838b5ed2bc\",\"type\":\"Imported: H&P (scanned)\",\"date\":\"2026-01-30\",\"author\":\"Kaitlyn Ramirez, AGNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"6fbd7cac-37ea-5458-96c0-292dc11d6284\",\"type\":\"Pre-op Consent Discussion\",\"date\":\"2026-02-26\",\"author\":\"Andrew Moore, DNP, AGPCNP-BC\",\"text\":\"Consent obtained; signature on file.\"},{\"doc_id\":\"d9499cc6-2dc1-5a54-90a3-06ac28fbb710\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-02-28\",\"author\":\"Megan Rodriguez, MSN, NP-C\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "d75efd8b-aa20-5530-9655-d5276c5bd4aa"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "534e01b0-2ce4-5f2a-ab2d-d1838b5ed2bc"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "6fbd7cac-37ea-5458-96c0-292dc11d6284"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "d9499cc6-2dc1-5a54-90a3-06ac28fbb710"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"45c71dad-c0de-5cfe-9dc8-bd8c497bef2b\",\"type\":\"PREOP - H&P - signed\",\"date\":\"2026-02-23\",\"author\":\"Stephanie E. Wong, FNP-BC\",\"text\":\"History: pre-op evaluation complete. Physical exam recorded with vitals. Procedure date target: 2026-03-05.\"},{\"doc_id\":\"d0644981-1200-5ade-8bdb-26aa540814bc\",\"type\":\"H and P (external)\",\"date\":\"2026-01-30\",\"author\":\"Olivia Thompson, FNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"6bf7813f-59e1-5eed-aee7-a4ac6c47ae39\",\"type\":\"Consent Counseling Note\",\"date\":\"2026-02-27\",\"author\":\"Stephanie D. Nguyen, DNP, AGPCNP-BC\",\"text\":\"Consent obtained and signed; documentation completed.\"},{\"doc_id\":\"9609b154-4038-52aa-898d-85753fd4eb4c\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-03-01\",\"author\":\"Christopher N. Hernandez, NP-C\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"},{\"doc_id\":\"39d3585a-4921-5911-bf8a-758787d2038e\",\"type\":\"Anticoag Plan (scanned)\",\"date\":\"2026-02-26\",\"author\":\"Priya A. Brooks, DO\",\"text\":\"Anticoagulation mentioned; no clear hold/resume guidance documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "45c71dad-c0de-5cfe-9dc8-bd8c497bef2b"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "d0644981-1200-5ade-8bdb-26aa540814bc"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "6bf7813f-59e1-5eed-aee7-a4ac6c47ae39"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "9609b154-4038-52aa-898d-85753fd4eb4c"
+      },
+      {
+        "type": "NO_PLAN_ANTICOAGULATION_MENTIONED",
+        "doc_id": "39d3585a-4921-5911-bf8a-758787d2038e"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"7aefc9ae-14a0-55b9-957f-861d3e532a3b\",\"type\":\"Scanned H and P [PDF]\",\"date\":\"2026-02-24\",\"author\":\"Jasmine O'Connor, AGNP-C\",\"text\":\"H&P note: assessment and plan documented with procedure readiness. Procedure date target: 2026-03-06.\"},{\"doc_id\":\"e43cff65-6e3d-5335-9f7f-a6d861ffb414\",\"type\":\"Hx & Physical (H&P) - signed\",\"date\":\"2026-01-30\",\"author\":\"Nicole Thompson, PMHNP-BC\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"92040c30-7556-5d4d-a4d1-ffae8724ebaf\",\"type\":\"Procedure Consent Packet\",\"date\":\"2026-02-28\",\"author\":\"Alexis C. Nguyen, NP\",\"text\":\"Electronic consent obtained and signed by patient for procedure.\"},{\"doc_id\":\"617d66c7-77dc-58f4-a376-eb930e83b476\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-03-02\",\"author\":\"Andrew Moore, MSN, APRN, FNP-C\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "7aefc9ae-14a0-55b9-957f-861d3e532a3b"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "e43cff65-6e3d-5335-9f7f-a6d861ffb414"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "92040c30-7556-5d4d-a4d1-ffae8724ebaf"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "617d66c7-77dc-58f4-a376-eb930e83b476"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"a20e4d3a-7810-529d-b3e7-61a556a6e5f2\",\"type\":\"Imported: Hx & Physical (H&P)\",\"date\":\"2026-02-25\",\"author\":\"Jasmine Goldberg, PMHNP-BC\",\"text\":\"HISTORY AND PHYSICAL: pre-op evaluation complete for planned procedure. Procedure date target: 2026-03-07.\"},{\"doc_id\":\"6cf7f91d-8ab7-5200-ad40-4ed666791fdb\",\"type\":\"Pre-op Surgical Clearance Note [PDF]\",\"date\":\"2026-02-05\",\"author\":\"Daniel Thompson, DNP, AGPCNP-BC\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"5c6db4b7-3a97-5b99-8368-387d436e11bc\",\"type\":\"Surgery Consent (scanned)\",\"date\":\"2026-03-01\",\"author\":\"Michael Wong, MSN, NP-C\",\"text\":\"Patient reviewed risks/benefits and signed surgical consent.\"},{\"doc_id\":\"09a9e635-d8e2-5fc4-a0dd-37d798d207e5\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-03-03\",\"author\":\"Hannah Goldberg, DNP, AGPCNP-BC\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"},{\"doc_id\":\"092312dc-17c4-5b4c-98eb-3f457a96ffa2\",\"type\":\"Perioperative Medication Plan\",\"date\":\"2026-02-28\",\"author\":\"Kevin R. Desai, FNP-C\",\"text\":\"Anticoagulant noted in medication list; perioperative management details not yet documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "a20e4d3a-7810-529d-b3e7-61a556a6e5f2"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "6cf7f91d-8ab7-5200-ad40-4ed666791fdb"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "5c6db4b7-3a97-5b99-8368-387d436e11bc"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "09a9e635-d8e2-5fc4-a0dd-37d798d207e5"
+      },
+      {
+        "type": "NO_PLAN_ANTICOAGULATION_MENTIONED",
+        "doc_id": "092312dc-17c4-5b4c-98eb-3f457a96ffa2"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"cb708d0a-014f-54bb-9c64-9fd18c43c3f0\",\"type\":\"History/Physical (H&P)\",\"date\":\"2026-01-22\",\"author\":\"Jessica V. Goldberg, AGNP-C\",\"text\":\"H&P completed; patient reviewed in pre-anesthesia clinic. Procedure date target: 2026-03-08.\"},{\"doc_id\":\"933b18e2-333d-5170-8df5-efe4711b3964\",\"type\":\"Preop History & Physical Exam (H&P)\",\"date\":\"2026-01-01\",\"author\":\"Olivia C. Brooks, AGNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"3c6a3975-6233-5c32-b7bf-59172cfe5850\",\"type\":\"Consent - Elective Procedure\",\"date\":\"2026-03-02\",\"author\":\"Christopher I. Rodriguez, MSN, NP-C\",\"text\":\"Signed consent scanned and verified before scheduling.\"},{\"doc_id\":\"674f877e-428c-57fd-92d3-c22c0771de25\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-03-04\",\"author\":\"Andrew Thompson, FNP-C\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "cb708d0a-014f-54bb-9c64-9fd18c43c3f0"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "933b18e2-333d-5170-8df5-efe4711b3964"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "3c6a3975-6233-5c32-b7bf-59172cfe5850"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "674f877e-428c-57fd-92d3-c22c0771de25"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"f8a30329-ad32-5236-a468-0c17ee2c3f55\",\"type\":\"History & Physical Exam (H&P) (scanned)\",\"date\":\"2026-02-27\",\"author\":\"Lauren M. Williams, APRN\",\"text\":\"Pre-op H and P documented with interval history and exam. Procedure date target: 2026-03-09.\"},{\"doc_id\":\"7d66a4f6-a0e2-5810-b35d-c6f1324065ce\",\"type\":\"PREOP - Preop H&P\",\"date\":\"2026-02-05\",\"author\":\"Sarah Sullivan, NP\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"78f571e3-f616-55d8-bb2f-6271c32914ab\",\"type\":\"Surgical Consent\",\"date\":\"2026-03-03\",\"author\":\"Brittany Desai, MSN, NP-C\",\"text\":\"Consent documented but unsigned; awaiting patient signature.\"},{\"doc_id\":\"f8bb1096-4bf6-58f8-97c6-b8bfdc07a4d1\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-03-05\",\"author\":\"Priya Brooks, NP\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "f8a30329-ad32-5236-a468-0c17ee2c3f55"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "7d66a4f6-a0e2-5810-b35d-c6f1324065ce"
+      },
+      {
+        "type": "UNSIGNED_SURGICAL_CONSENT",
+        "doc_id": "78f571e3-f616-55d8-bb2f-6271c32914ab"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "f8bb1096-4bf6-58f8-97c6-b8bfdc07a4d1"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"e0c577a1-69a1-5008-a143-98b72ac8e08b\",\"type\":\"Pre-op Preop H&P (external)\",\"date\":\"2026-02-28\",\"author\":\"Courtney H. Murphy, FNP-C\",\"text\":\"HPI: pre-op evaluation. PMH reviewed. ROS negative. PE documented. Procedure date target: 2026-03-10.\"},{\"doc_id\":\"a21cafac-4ed6-5cbb-8b73-2b92fee3328f\",\"type\":\"Scanned Pre-op H&P (scanned)\",\"date\":\"2026-02-05\",\"author\":\"Christopher Moore, FNP-BC\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"e17a2d65-b604-531d-a6a8-452dd018422d\",\"type\":\"Procedure Consent Form\",\"date\":\"2026-03-04\",\"author\":\"Courtney Williams, APRN, FNP-C\",\"text\":\"Consent obtained and signed; documentation completed.\"},{\"doc_id\":\"d7284ff7-698d-5c77-899d-c77d5e66e1e9\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-03-06\",\"author\":\"Anjali Stein, APRN, FNP-C\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "e0c577a1-69a1-5008-a143-98b72ac8e08b"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "a21cafac-4ed6-5cbb-8b73-2b92fee3328f"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "e17a2d65-b604-531d-a6a8-452dd018422d"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "d7284ff7-698d-5c77-899d-c77d5e66e1e9"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"65f7f08d-32d2-58de-ab47-86a5319484af\",\"type\":\"Preop Pre-op H&P - signed\",\"date\":\"2026-03-01\",\"author\":\"Rachel Natarajan, PMHNP-BC\",\"text\":\"History: pre-op evaluation complete. Physical exam recorded with vitals. Procedure date target: 2026-03-11.\"},{\"doc_id\":\"077cf182-cea5-57fa-b586-2a82708af5a1\",\"type\":\"Imported: Pre-anesthesia H&P (external)\",\"date\":\"2026-02-05\",\"author\":\"Lauren Brown, APRN, FNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"2f668e56-4a6e-5845-b7c2-8e4da90bff84\",\"type\":\"Consent for Surgery\",\"date\":\"2026-03-05\",\"author\":\"Amanda Shah, DO\",\"text\":\"Electronic consent obtained and signed by patient for procedure.\"},{\"doc_id\":\"ce4062be-6d79-5dbe-8a71-8c732fbc099f\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-03-07\",\"author\":\"Megan Johnson, FNP-BC\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "65f7f08d-32d2-58de-ab47-86a5319484af"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "077cf182-cea5-57fa-b586-2a82708af5a1"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "2f668e56-4a6e-5845-b7c2-8e4da90bff84"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "ce4062be-6d79-5dbe-8a71-8c732fbc099f"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"8e3e65c9-48f3-5a95-bb47-d609b772313f\",\"type\":\"PREOP - Pre-anesthesia H&P [PDF]\",\"date\":\"2026-03-02\",\"author\":\"Jessica Shah, DNP, FNP-BC\",\"text\":\"H&P note: assessment and plan documented with procedure readiness. Procedure date target: 2026-03-12.\"},{\"doc_id\":\"2b507c2a-331c-5609-9583-776f21e7afea\",\"type\":\"Admission H&P - signed\",\"date\":\"2026-02-05\",\"author\":\"Olivia Chen, APRN\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"45278cc4-bb41-5cb1-990e-9f32df3cb1af\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-03-08\",\"author\":\"Kevin M. Shah, DO\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "8e3e65c9-48f3-5a95-bb47-d609b772313f"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "2b507c2a-331c-5609-9583-776f21e7afea"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "45278cc4-bb41-5cb1-990e-9f32df3cb1af"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"21b12cb2-0850-5775-b14a-e6712b86b3e1\",\"type\":\"Scanned Admission H&P\",\"date\":\"2026-03-03\",\"author\":\"Tiffany Brooks, APRN\",\"text\":\"HISTORY AND PHYSICAL: pre-op evaluation complete for planned procedure. Procedure date target: 2026-03-13.\"},{\"doc_id\":\"29a5a658-1aa7-5f48-b71b-fde3a4629701\",\"type\":\"Medical Clearance [PDF]\",\"date\":\"2026-02-11\",\"author\":\"Stephanie Natarajan, DO\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"3b1cc3ea-2d06-55f7-b639-8667e92cfaf7\",\"type\":\"Consent Counseling Note\",\"date\":\"2026-03-07\",\"author\":\"Tiffany W. Sullivan, DO\",\"text\":\"Signed consent scanned and verified before scheduling.\"},{\"doc_id\":\"257285e8-c643-51e5-970a-8e4af66ef9ad\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-03-09\",\"author\":\"Lauren K. Desai, MSN, APRN, FNP-C\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "21b12cb2-0850-5775-b14a-e6712b86b3e1"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "29a5a658-1aa7-5f48-b71b-fde3a4629701"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "3b1cc3ea-2d06-55f7-b639-8667e92cfaf7"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "257285e8-c643-51e5-970a-8e4af66ef9ad"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"31776655-e987-506a-9aac-db2db313bd83\",\"type\":\"Procedure Consent Packet\",\"date\":\"2026-03-08\",\"author\":\"Kevin Sullivan, PMHNP-BC\",\"text\":\"Consent obtained; signature on file.\"},{\"doc_id\":\"3fbf36b8-3d9d-53c9-a449-61cf468764a2\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-03-10\",\"author\":\"Laura Shah, MD\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"}]",
+    [
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "31776655-e987-506a-9aac-db2db313bd83"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "3fbf36b8-3d9d-53c9-a449-61cf468764a2"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"ffc2467a-deac-595e-bf6e-8a615016b9f4\",\"type\":\"Consult H&P (scanned)\",\"date\":\"2026-03-05\",\"author\":\"Nicole Shah, FNP-C\",\"text\":\"Pre-op H and P documented with interval history and exam. Procedure date target: 2026-03-15.\"},{\"doc_id\":\"6fed8663-8ff1-5d5a-a2bf-fda87b3ee5db\",\"type\":\"Preop H+P (H&P)\",\"date\":\"2026-02-11\",\"author\":\"Brian Rivera, PMHNP-BC\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"6f829b7f-09e4-5df4-897f-b17f13310315\",\"type\":\"Surgery Consent (scanned)\",\"date\":\"2026-03-09\",\"author\":\"Michael Z. Brown, DO\",\"text\":\"Consent obtained and signed; documentation completed.\"},{\"doc_id\":\"0778e173-59f7-582d-b41e-f4846de5fe20\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-03-11\",\"author\":\"Brittany Moore, DNP, AGPCNP-BC\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "ffc2467a-deac-595e-bf6e-8a615016b9f4"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "6fed8663-8ff1-5d5a-a2bf-fda87b3ee5db"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "6f829b7f-09e4-5df4-897f-b17f13310315"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "0778e173-59f7-582d-b41e-f4846de5fe20"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"bc6662b2-ce27-5b8a-a7d3-6f126661bbf2\",\"type\":\"H+P (H&P) (external)\",\"date\":\"2026-01-30\",\"author\":\"Tiffany B. Carter, MD\",\"text\":\"HPI: pre-op evaluation. PMH reviewed. ROS negative. PE documented. Procedure date target: 2026-03-16.\"},{\"doc_id\":\"f30a909c-d26b-5879-a62d-341ee2ffe554\",\"type\":\"PREOP - H/P (H&P) (scanned)\",\"date\":\"2026-01-07\",\"author\":\"Alexis Rivera, MSN, APRN, FNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"7a6123a0-7f1b-591c-94be-cf81d65bf391\",\"type\":\"Consent - Elective Procedure\",\"date\":\"2026-03-10\",\"author\":\"Kevin Q. Adams, DNP, FNP-BC\",\"text\":\"Electronic consent obtained and signed by patient for procedure.\"},{\"doc_id\":\"11a57159-c8f6-5f27-a1ea-b9cb4651e7d2\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-03-12\",\"author\":\"Tiffany P. Martinez, NP-C\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "bc6662b2-ce27-5b8a-a7d3-6f126661bbf2"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "f30a909c-d26b-5879-a62d-341ee2ffe554"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "7a6123a0-7f1b-591c-94be-cf81d65bf391"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "11a57159-c8f6-5f27-a1ea-b9cb4651e7d2"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"89fbc4a7-5a5e-5b71-85eb-d5b254e0ba55\",\"type\":\"Pre-op H/P (H&P) - signed\",\"date\":\"2026-03-07\",\"author\":\"Robert E. Desai, APRN\",\"text\":\"History: pre-op evaluation complete. Physical exam recorded with vitals. Procedure date target: 2026-03-17.\"},{\"doc_id\":\"1f5be5f7-1a56-5e66-9c45-2e94e55b0271\",\"type\":\"Scanned Hist & Phys (H&P) (external)\",\"date\":\"2026-02-11\",\"author\":\"Rachel Desai, DO\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"81e2f72a-f558-5c73-853d-5383ea9f59b1\",\"type\":\"Surgical Consent\",\"date\":\"2026-03-11\",\"author\":\"Stephanie Patel, MSN, NP-C\",\"text\":\"Patient reviewed risks/benefits and signed surgical consent.\"},{\"doc_id\":\"08378923-717b-50f8-9bb1-0d78e19d1f66\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-03-13\",\"author\":\"Christopher Johnson, DO\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "89fbc4a7-5a5e-5b71-85eb-d5b254e0ba55"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "1f5be5f7-1a56-5e66-9c45-2e94e55b0271"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "81e2f72a-f558-5c73-853d-5383ea9f59b1"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "08378923-717b-50f8-9bb1-0d78e19d1f66"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"9ce841d2-3610-5034-b971-158e11ec0d86\",\"type\":\"Preop Hist & Phys (H&P) [PDF]\",\"date\":\"2026-03-08\",\"author\":\"Alexis O. Chen, MSN, NP-C\",\"text\":\"H&P note: assessment and plan documented with procedure readiness. Procedure date target: 2026-03-18.\"},{\"doc_id\":\"6f8ecbd9-d9d7-5f62-94aa-0e7de384ab9d\",\"type\":\"Imported: History & Physical (H&P) - signed\",\"date\":\"2026-02-11\",\"author\":\"Laura Stein, FNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"ca33b64f-3757-5cd4-9a05-ca3493296b95\",\"type\":\"Procedure Consent Form\",\"date\":\"2026-03-12\",\"author\":\"Tiffany Goldberg, FNP-C\",\"text\":\"Unsigned consent on chart; provider requested signature before scheduling.\"},{\"doc_id\":\"a360f382-325d-5835-8459-b0c70efa1278\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-03-14\",\"author\":\"Rachel Rodriguez, MD\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "9ce841d2-3610-5034-b971-158e11ec0d86"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "6f8ecbd9-d9d7-5f62-94aa-0e7de384ab9d"
+      },
+      {
+        "type": "UNSIGNED_SURGICAL_CONSENT",
+        "doc_id": "ca33b64f-3757-5cd4-9a05-ca3493296b95"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "a360f382-325d-5835-8459-b0c70efa1278"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"d0fdac8a-87e7-571d-a47c-334b3edb69ce\",\"type\":\"PREOP - History & Physical (H&P)\",\"date\":\"2026-03-09\",\"author\":\"Brittany N. Johnson, DO\",\"text\":\"HISTORY AND PHYSICAL: pre-op evaluation complete for planned procedure. Procedure date target: 2026-03-19.\"},{\"doc_id\":\"162990fe-f57c-564c-984e-41040fbe66e2\",\"type\":\"Pre-op Evaluation [PDF]\",\"date\":\"2026-02-17\",\"author\":\"Kaitlyn Stein, DNP, AGPCNP-BC\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"ad5690b4-7cef-5998-b791-4c2dd331edaf\",\"type\":\"Consent for Surgery\",\"date\":\"2026-03-13\",\"author\":\"Andrew Williams, APRN, FNP-C\",\"text\":\"Consent obtained; signature on file.\"},{\"doc_id\":\"ea245b1c-8588-5769-a975-b2407ed76230\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-03-15\",\"author\":\"Michael M. Williams, MSN, APRN, FNP-C\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "d0fdac8a-87e7-571d-a47c-334b3edb69ce"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "162990fe-f57c-564c-984e-41040fbe66e2"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "ad5690b4-7cef-5998-b791-4c2dd331edaf"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "ea245b1c-8588-5769-a975-b2407ed76230"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"c6331e7b-fdf7-52e2-bc0b-76071fef1b20\",\"type\":\"Scanned Preoperative History & Physical (H&P)\",\"date\":\"2026-03-10\",\"author\":\"Matthew Thompson, DNP, FNP-BC\",\"text\":\"H&P completed; patient reviewed in pre-anesthesia clinic. Procedure date target: 2026-03-20.\"},{\"doc_id\":\"e8a353b9-ab05-586e-bcdf-0ed310af672c\",\"type\":\"Initial H&P\",\"date\":\"2026-02-17\",\"author\":\"Olivia Rodriguez, DNP, FNP-BC\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"98b7e014-fc98-580a-a2f0-9aea7fbea8d1\",\"type\":\"Pre-op Consent Discussion\",\"date\":\"2026-03-14\",\"author\":\"Christopher F. Stein, PMHNP-BC\",\"text\":\"Consent obtained and signed; documentation completed.\"},{\"doc_id\":\"f0db2b51-2c34-57c9-b304-75de71e7a16f\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-03-16\",\"author\":\"Tiffany V. Stein, MSN, NP-C\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "c6331e7b-fdf7-52e2-bc0b-76071fef1b20"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "e8a353b9-ab05-586e-bcdf-0ed310af672c"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "98b7e014-fc98-580a-a2f0-9aea7fbea8d1"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "f0db2b51-2c34-57c9-b304-75de71e7a16f"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"0eb67951-00cf-5b04-81cb-85dc8a56b3c8\",\"type\":\"Imported: Initial H&P (scanned)\",\"date\":\"2026-03-11\",\"author\":\"Jessica A. Shah, DO\",\"text\":\"Pre-op H and P documented with interval history and exam. Procedure date target: 2026-03-21.\"},{\"doc_id\":\"bfea860b-565f-5d3d-8d2a-374360e56a45\",\"type\":\"Pre-op Surgical H&P\",\"date\":\"2026-02-17\",\"author\":\"Lauren Ramirez, PMHNP-BC\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"2f5fc768-eba3-55ea-9a28-871594225eff\",\"type\":\"Consent Counseling Note\",\"date\":\"2026-03-15\",\"author\":\"Alexis N. Sullivan, APRN, FNP-C\",\"text\":\"Electronic consent obtained and signed by patient for procedure.\"},{\"doc_id\":\"f3a0b3d9-d4ab-5a75-8778-9a4fe856957e\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-03-17\",\"author\":\"Amanda Sullivan, NP-C\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "0eb67951-00cf-5b04-81cb-85dc8a56b3c8"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "bfea860b-565f-5d3d-8d2a-374360e56a45"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "2f5fc768-eba3-55ea-9a28-871594225eff"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "f3a0b3d9-d4ab-5a75-8778-9a4fe856957e"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"5b948539-5013-5726-bd41-16b1ad4abf5a\",\"type\":\"Surgical H&P (external)\",\"date\":\"2026-03-12\",\"author\":\"Christopher Adams, MSN, NP-C\",\"text\":\"HPI: pre-op evaluation. PMH reviewed. ROS negative. PE documented. Procedure date target: 2026-03-22.\"},{\"doc_id\":\"5d19dc6d-c5e0-5867-bf8d-89a044a41017\",\"type\":\"Preop Outpatient H&P (scanned)\",\"date\":\"2026-02-17\",\"author\":\"Anjali O. Johnson, APRN, FNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"25c3256a-0441-5af1-9864-5cd6296fafb3\",\"type\":\"Procedure Consent Packet\",\"date\":\"2026-03-16\",\"author\":\"Hannah Johnson, MD\",\"text\":\"Patient reviewed risks/benefits and signed surgical consent.\"},{\"doc_id\":\"2e0b5d03-a565-5f9b-9056-63726281ba2f\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-03-18\",\"author\":\"Kaitlyn Thompson, MSN, NP-C\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"},{\"doc_id\":\"3e1a068e-0d4b-50ae-9f25-db4840313e25\",\"type\":\"Cardiology Progress Note - Anticoag\",\"date\":\"2026-03-15\",\"author\":\"Stephanie Brown, MSN, APRN, FNP-C\",\"text\":\"Anticoagulant noted in medication list; perioperative management details not yet documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "5b948539-5013-5726-bd41-16b1ad4abf5a"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "5d19dc6d-c5e0-5867-bf8d-89a044a41017"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "25c3256a-0441-5af1-9864-5cd6296fafb3"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "2e0b5d03-a565-5f9b-9056-63726281ba2f"
+      },
+      {
+        "type": "NO_PLAN_ANTICOAGULATION_MENTIONED",
+        "doc_id": "3e1a068e-0d4b-50ae-9f25-db4840313e25"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"c46d846f-a779-5381-a380-a01f6209e765\",\"type\":\"Outpatient H&P - signed\",\"date\":\"2026-03-13\",\"author\":\"Brittany J. Hernandez, PMHNP-BC\",\"text\":\"History: pre-op evaluation complete. Physical exam recorded with vitals. Procedure date target: 2026-03-23.\"},{\"doc_id\":\"463947fe-893e-5a0e-8744-e82f7cb83f35\",\"type\":\"PREOP - Clinic H&P (external)\",\"date\":\"2026-02-17\",\"author\":\"Daniel Natarajan, DNP, FNP-BC\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"c5bfa7ba-e3ed-5194-9f3d-d53519a564e2\",\"type\":\"Surgery Consent (scanned)\",\"date\":\"2026-03-17\",\"author\":\"Danielle Goldberg, PMHNP-BC\",\"text\":\"Signed consent scanned and verified before scheduling.\"},{\"doc_id\":\"fa4b60c8-1252-532e-8386-f1813d0b107d\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-03-19\",\"author\":\"Anjali Brooks, DNP, FNP-BC\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "c46d846f-a779-5381-a380-a01f6209e765"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "463947fe-893e-5a0e-8744-e82f7cb83f35"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "c5bfa7ba-e3ed-5194-9f3d-d53519a564e2"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "fa4b60c8-1252-532e-8386-f1813d0b107d"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"85dba453-6ad2-5216-bf19-ad17da857fb5\",\"type\":\"Pre-op Clinic H&P [PDF]\",\"date\":\"2026-03-14\",\"author\":\"Alexis Rivera, DO\",\"text\":\"H&P note: assessment and plan documented with procedure readiness. Procedure date target: 2026-03-24.\"},{\"doc_id\":\"17d21596-f9da-5fe3-a66a-efb8dd8dae2f\",\"type\":\"Scanned H&P Update - signed\",\"date\":\"2026-02-17\",\"author\":\"Hannah Park, APRN, FNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"5105686c-c169-5cd8-b9e3-b95716151b59\",\"type\":\"Consent - Elective Procedure\",\"date\":\"2026-03-18\",\"author\":\"Nicole E. Stein, APRN\",\"text\":\"Consent obtained; signature on file.\"},{\"doc_id\":\"4328b9b5-1388-5fc7-9c0f-76d19a2ab7f1\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-03-20\",\"author\":\"Priya L. Nguyen, NP-C\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "85dba453-6ad2-5216-bf19-ad17da857fb5"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "17d21596-f9da-5fe3-a66a-efb8dd8dae2f"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "5105686c-c169-5cd8-b9e3-b95716151b59"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "4328b9b5-1388-5fc7-9c0f-76d19a2ab7f1"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"ed5b72cf-75a7-5c46-a47c-91c1945fa765\",\"type\":\"PREOP - History and Physical\",\"date\":\"2026-03-16\",\"author\":\"Olivia Moore, FNP-BC\",\"text\":\"H&P completed; patient reviewed in pre-anesthesia clinic. Procedure date target: 2026-03-26.\"},{\"doc_id\":\"3aedd420-76a5-5bbc-9819-bcdd1920bcf8\",\"type\":\"H&P Note\",\"date\":\"2026-02-23\",\"author\":\"Lauren Z. Rodriguez, APRN, FNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"8c350036-6138-54db-a8f0-4a41e9b388a1\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-03-22\",\"author\":\"Danielle Rodriguez, APRN, FNP-C\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "ed5b72cf-75a7-5c46-a47c-91c1945fa765"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "3aedd420-76a5-5bbc-9819-bcdd1920bcf8"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "8c350036-6138-54db-a8f0-4a41e9b388a1"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"dc18294a-5aee-59ae-8e3b-cef23fe64ebd\",\"type\":\"Scanned H&P Note (scanned)\",\"date\":\"2026-03-17\",\"author\":\"Christopher Johnson, APRN\",\"text\":\"Pre-op H and P documented with interval history and exam. Procedure date target: 2026-03-27.\"},{\"doc_id\":\"0bbf946c-7f67-5468-9a3e-2bd9c92793e1\",\"type\":\"Pre-op H and P\",\"date\":\"2026-02-23\",\"author\":\"Emily Johnson, MSN, APRN, FNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"8100b3b2-7cd0-5c5e-9308-167d59cf2f1a\",\"type\":\"Consent for Surgery\",\"date\":\"2026-03-21\",\"author\":\"Christopher C. Martinez, NP\",\"text\":\"Patient reviewed risks/benefits and signed surgical consent.\"},{\"doc_id\":\"46d5aaf5-eeb8-58a2-af1e-90a030748266\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-03-23\",\"author\":\"Tiffany Wong, MSN, NP-C\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"},{\"doc_id\":\"d35edef4-5df4-5a4c-9e83-ac3c0c096fec\",\"type\":\"Perioperative Medication Review\",\"date\":\"2026-03-20\",\"author\":\"Daniel Wong, DNP, AGPCNP-BC\",\"text\":\"Anticoagulant noted in medication list; perioperative management details not yet documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "dc18294a-5aee-59ae-8e3b-cef23fe64ebd"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "0bbf946c-7f67-5468-9a3e-2bd9c92793e1"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "8100b3b2-7cd0-5c5e-9308-167d59cf2f1a"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "46d5aaf5-eeb8-58a2-af1e-90a030748266"
+      },
+      {
+        "type": "NO_PLAN_ANTICOAGULATION_MENTIONED",
+        "doc_id": "d35edef4-5df4-5a4c-9e83-ac3c0c096fec"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"fb11dfa0-e63a-5d09-8d1b-ae087a16790b\",\"type\":\"Pre-op Consent Discussion\",\"date\":\"2026-03-22\",\"author\":\"Stephanie Shah, MSN, NP-C\",\"text\":\"Signed consent scanned and verified before scheduling.\"},{\"doc_id\":\"3dcc4322-04a1-5e71-bcd0-ca6ac504bf89\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-03-24\",\"author\":\"Megan Adams, NP\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"}]",
+    [
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "fb11dfa0-e63a-5d09-8d1b-ae087a16790b"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "3dcc4322-04a1-5e71-bcd0-ca6ac504bf89"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"58a87237-6d24-57aa-979d-3f0cc34438fd\",\"type\":\"History and Physical Examination - signed\",\"date\":\"2026-03-19\",\"author\":\"Brittany E. Williams, MD\",\"text\":\"History: pre-op evaluation complete. Physical exam recorded with vitals. Procedure date target: 2026-03-29.\"},{\"doc_id\":\"c16a52b9-2031-5718-9342-dc669042ccd0\",\"type\":\"Preop H&P (external)\",\"date\":\"2026-02-23\",\"author\":\"Kevin Desai, MD\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"27686450-e1f1-5866-820c-dbc63107d9d4\",\"type\":\"Consent Counseling Note\",\"date\":\"2026-03-23\",\"author\":\"Stephanie R. Rodriguez, APRN, FNP-C\",\"text\":\"Consent obtained; signature on file.\"},{\"doc_id\":\"33321cd5-cb32-5c39-9e90-d220bc27aecd\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-03-25\",\"author\":\"Brian Kim, NP\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "58a87237-6d24-57aa-979d-3f0cc34438fd"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "c16a52b9-2031-5718-9342-dc669042ccd0"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "27686450-e1f1-5866-820c-dbc63107d9d4"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "33321cd5-cb32-5c39-9e90-d220bc27aecd"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"aed4ec0b-f600-5c45-86f1-3683190cccda\",\"type\":\"H&P [PDF]\",\"date\":\"2026-03-20\",\"author\":\"Sarah Y. Kim, APRN, FNP-C\",\"text\":\"H&P note: assessment and plan documented with procedure readiness. Procedure date target: 2026-03-30.\"},{\"doc_id\":\"95d46190-1f38-5227-b55a-43cfb010ca83\",\"type\":\"PREOP - H and P - signed\",\"date\":\"2026-02-23\",\"author\":\"Christopher I. Lee, DNP, AGPCNP-BC\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"5c6ec0cc-21fb-5845-ab92-cca2846c4c17\",\"type\":\"Procedure Consent Packet\",\"date\":\"2026-03-24\",\"author\":\"Amanda E. Rivera, DNP, AGPCNP-BC\",\"text\":\"Consent obtained and signed; documentation completed.\"},{\"doc_id\":\"c4b4910f-efad-50c5-8c07-b2828e2897b3\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-03-26\",\"author\":\"Olivia O. Stein, NP-C\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "aed4ec0b-f600-5c45-86f1-3683190cccda"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "95d46190-1f38-5227-b55a-43cfb010ca83"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "5c6ec0cc-21fb-5845-ab92-cca2846c4c17"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "c4b4910f-efad-50c5-8c07-b2828e2897b3"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"6f56cea7-123a-5d0c-910c-55226e38448e\",\"type\":\"Pre-op H and P\",\"date\":\"2026-03-21\",\"author\":\"Laura T. Chen, NP-C\",\"text\":\"HISTORY AND PHYSICAL: pre-op evaluation complete for planned procedure. Procedure date target: 2026-03-31.\"},{\"doc_id\":\"6c223371-e463-510e-b1f0-f51e15c5e99e\",\"type\":\"Scanned Pre-anesthesia Evaluation [PDF]\",\"date\":\"2026-03-01\",\"author\":\"Jasmine Williams, APRN, FNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"7371e949-d5d4-5186-8df2-7643f4743ed4\",\"type\":\"Surgery Consent (scanned)\",\"date\":\"2026-03-25\",\"author\":\"Sarah Nguyen, NP\",\"text\":\"Electronic consent obtained and signed by patient for procedure.\"},{\"doc_id\":\"92aa8bb3-021d-576a-9c6a-e554117c65ba\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-03-27\",\"author\":\"Brian Natarajan, MSN, APRN, FNP-C\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "6f56cea7-123a-5d0c-910c-55226e38448e"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "6c223371-e463-510e-b1f0-f51e15c5e99e"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "7371e949-d5d4-5186-8df2-7643f4743ed4"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "92aa8bb3-021d-576a-9c6a-e554117c65ba"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"cedaeeee-03f1-535a-bbb1-798c9b3a8a4f\",\"type\":\"PREOP - History/Physical (H&P) (scanned)\",\"date\":\"2026-03-23\",\"author\":\"Hannah Park, MSN, NP-C\",\"text\":\"Pre-op H and P documented with interval history and exam. Procedure date target: 2026-04-02.\"},{\"doc_id\":\"41ff2483-f4a7-5eea-b7fd-04e6b97e83cd\",\"type\":\"History & Physical Exam (H&P)\",\"date\":\"2026-03-01\",\"author\":\"Amanda H. Adams, DNP, AGPCNP-BC\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"d1282783-0221-5f17-ad65-cf1e2950ac32\",\"type\":\"Surgical Consent\",\"date\":\"2026-03-27\",\"author\":\"Robert W. Desai, FNP-BC\",\"text\":\"Signed consent scanned and verified before scheduling.\"},{\"doc_id\":\"deaa6337-c80e-5200-b907-9f5521f0501f\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-03-29\",\"author\":\"Robert Chen, MSN, APRN, FNP-C\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "cedaeeee-03f1-535a-bbb1-798c9b3a8a4f"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "41ff2483-f4a7-5eea-b7fd-04e6b97e83cd"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "d1282783-0221-5f17-ad65-cf1e2950ac32"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "deaa6337-c80e-5200-b907-9f5521f0501f"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"222d0c7e-1409-58e1-9cd7-65128e391508\",\"type\":\"Scanned History & Physical Exam (H&P) (external)\",\"date\":\"2026-03-24\",\"author\":\"Hannah Brown, PMHNP-BC\",\"text\":\"HPI: pre-op evaluation. PMH reviewed. ROS negative. PE documented. Procedure date target: 2026-04-03.\"},{\"doc_id\":\"c67b0885-ec52-55ad-a229-4df9fcbaa58d\",\"type\":\"Preop H&P (scanned)\",\"date\":\"2026-03-01\",\"author\":\"Priya Park, MD\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"a2719c6d-5189-5dd5-9ec7-70d31cee5373\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-03-30\",\"author\":\"Andrew Park, MD\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "222d0c7e-1409-58e1-9cd7-65128e391508"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "c67b0885-ec52-55ad-a229-4df9fcbaa58d"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "a2719c6d-5189-5dd5-9ec7-70d31cee5373"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"f2b40a66-aee1-5ba4-92b5-b6e52dfe76ef\",\"type\":\"Imported: Preop H&P - signed\",\"date\":\"2026-03-25\",\"author\":\"Stephanie Chen, FNP-C\",\"text\":\"History: pre-op evaluation complete. Physical exam recorded with vitals. Procedure date target: 2026-04-04.\"},{\"doc_id\":\"4ce6118a-8473-5c60-a516-3c0e2f872e56\",\"type\":\"Pre-op Pre-op H&P (external)\",\"date\":\"2026-03-01\",\"author\":\"Andrew Desai, PMHNP-BC\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"7193f6c5-8a1b-5419-9a97-3c0ff3c03527\",\"type\":\"Consent for Surgery\",\"date\":\"2026-03-29\",\"author\":\"Stephanie Johnson, AGNP-C\",\"text\":\"Consent obtained and signed; documentation completed.\"},{\"doc_id\":\"96820f14-8075-514b-93de-4c29bdcc0e6b\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-03-31\",\"author\":\"Laura Desai, DNP, FNP-BC\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "f2b40a66-aee1-5ba4-92b5-b6e52dfe76ef"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "4ce6118a-8473-5c60-a516-3c0e2f872e56"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "7193f6c5-8a1b-5419-9a97-3c0ff3c03527"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "96820f14-8075-514b-93de-4c29bdcc0e6b"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"19572802-568f-510f-81d9-d45cbb509086\",\"type\":\"Pre-op H&P [PDF]\",\"date\":\"2026-03-26\",\"author\":\"Rachel Z. Sullivan, DNP, FNP-BC\",\"text\":\"H&P note: assessment and plan documented with procedure readiness. Procedure date target: 2026-04-05.\"},{\"doc_id\":\"c0574fea-b506-594b-8382-0196fe434dc3\",\"type\":\"Preop Pre-anesthesia H&P - signed\",\"date\":\"2026-03-01\",\"author\":\"Brian Natarajan, MSN, APRN, FNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"8f9e6571-395c-530f-ac45-cadd4962a751\",\"type\":\"Pre-op Consent Discussion\",\"date\":\"2026-03-30\",\"author\":\"Michael D. O'Connor, APRN\",\"text\":\"Electronic consent obtained and signed by patient for procedure.\"},{\"doc_id\":\"d6dc7d62-39fc-58a0-acce-d76a81fb9043\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-04-01\",\"author\":\"Hannah Martinez, APRN\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "19572802-568f-510f-81d9-d45cbb509086"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "c0574fea-b506-594b-8382-0196fe434dc3"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "8f9e6571-395c-530f-ac45-cadd4962a751"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "d6dc7d62-39fc-58a0-acce-d76a81fb9043"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"03483ae0-9782-56a8-a1ff-f58c1502a10f\",\"type\":\"Consent Counseling Note\",\"date\":\"2026-03-31\",\"author\":\"Alexis Carter, AGNP-C\",\"text\":\"Patient reviewed risks/benefits and signed surgical consent.\"},{\"doc_id\":\"cc3d8324-984d-5dcb-82f2-7afe9ca0d8b7\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-04-02\",\"author\":\"Anjali B. Carter, NP-C\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"}]",
+    [
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "03483ae0-9782-56a8-a1ff-f58c1502a10f"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "cc3d8324-984d-5dcb-82f2-7afe9ca0d8b7"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"58a08e2b-8b71-5b5f-969e-8586ba221656\",\"type\":\"Pre-op Admission H&P\",\"date\":\"2026-03-28\",\"author\":\"Michael W. Thompson, DNP, FNP-BC\",\"text\":\"H&P completed; patient reviewed in pre-anesthesia clinic. Procedure date target: 2026-04-07.\"},{\"doc_id\":\"a48d086e-87c6-5229-983f-fff8a75c842f\",\"type\":\"Scanned Hospitalist H&P\",\"date\":\"2026-03-07\",\"author\":\"Christopher P. O'Connor, FNP-BC\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"4fb1264a-be4c-5b69-bd78-522f6d95c11e\",\"type\":\"Procedure Consent Packet\",\"date\":\"2026-04-01\",\"author\":\"Anjali Desai, DNP, AGPCNP-BC\",\"text\":\"Signed consent scanned and verified before scheduling.\"},{\"doc_id\":\"c9cece47-8e5b-5413-b75d-7abea65f9eed\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-04-03\",\"author\":\"Hannah Rivera, APRN, FNP-C\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "58a08e2b-8b71-5b5f-969e-8586ba221656"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "a48d086e-87c6-5229-983f-fff8a75c842f"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "4fb1264a-be4c-5b69-bd78-522f6d95c11e"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "c9cece47-8e5b-5413-b75d-7abea65f9eed"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"6fa954e5-6cea-505e-92e1-07d7188d734d\",\"type\":\"Preop Hospitalist H&P (scanned)\",\"date\":\"2026-03-29\",\"author\":\"Alexis Rodriguez, NP-C\",\"text\":\"Pre-op H and P documented with interval history and exam. Procedure date target: 2026-04-08.\"},{\"doc_id\":\"e7d2bbfd-b672-5e84-b8b2-2da55f37dc17\",\"type\":\"Imported: Consult H&P\",\"date\":\"2026-03-07\",\"author\":\"Lauren Thompson, DO\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"e3a8a2ad-7b3f-547c-97d3-fc6bf01ca091\",\"type\":\"Surgery Consent (scanned)\",\"date\":\"2026-04-02\",\"author\":\"Brian Johnson, DNP, AGPCNP-BC\",\"text\":\"Consent obtained; signature on file.\"},{\"doc_id\":\"5ed1334d-3e34-5cac-91f5-0bb39e10ec54\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-04-04\",\"author\":\"Sarah P. Desai, FNP-C\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"},{\"doc_id\":\"868595c7-2e6b-5eda-9603-f38ba151a087\",\"type\":\"Perioperative Medication Review\",\"date\":\"2026-04-01\",\"author\":\"Priya Y. Adams, FNP-BC\",\"text\":\"Apixaban listed; perioperative management plan to be finalized.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "6fa954e5-6cea-505e-92e1-07d7188d734d"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "e7d2bbfd-b672-5e84-b8b2-2da55f37dc17"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "e3a8a2ad-7b3f-547c-97d3-fc6bf01ca091"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "5ed1334d-3e34-5cac-91f5-0bb39e10ec54"
+      },
+      {
+        "type": "NO_PLAN_ANTICOAGULATION_MENTIONED",
+        "doc_id": "868595c7-2e6b-5eda-9603-f38ba151a087"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"6fe4c274-4722-54ba-88af-b5cd9bd96c2a\",\"type\":\"PREOP - Consult H&P (external)\",\"date\":\"2026-03-30\",\"author\":\"Jasmine Johnson, PMHNP-BC\",\"text\":\"HPI: pre-op evaluation. PMH reviewed. ROS negative. PE documented. Procedure date target: 2026-04-09.\"},{\"doc_id\":\"c1204a89-ebee-5c55-aee3-a1a5dfa55e72\",\"type\":\"H+P (H&P) (scanned)\",\"date\":\"2026-03-07\",\"author\":\"Robert Murphy, NP\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"b6abbed4-318a-57a8-a46b-e3df8a28b593\",\"type\":\"Consent - Elective Procedure\",\"date\":\"2026-04-03\",\"author\":\"Andrew A. Sullivan, DNP, AGPCNP-BC\",\"text\":\"Consent obtained and signed; documentation completed.\"},{\"doc_id\":\"82ccdcb2-2a5f-510f-ad67-2a9225539fd7\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-04-05\",\"author\":\"Laura O'Connor, FNP-BC\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "6fe4c274-4722-54ba-88af-b5cd9bd96c2a"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "c1204a89-ebee-5c55-aee3-a1a5dfa55e72"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "b6abbed4-318a-57a8-a46b-e3df8a28b593"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "82ccdcb2-2a5f-510f-ad67-2a9225539fd7"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"d4783f1e-b314-5e01-96f5-aac87f80ab2d\",\"type\":\"Scanned H+P (H&P) - signed\",\"date\":\"2026-02-24\",\"author\":\"Hannah Y. Natarajan, DNP, AGPCNP-BC\",\"text\":\"History: pre-op evaluation complete. Physical exam recorded with vitals. Procedure date target: 2026-04-10.\"},{\"doc_id\":\"c81e6e54-3dc7-5eb5-84e9-d46380a91b6a\",\"type\":\"H/P (H&P) (external)\",\"date\":\"2026-01-31\",\"author\":\"Danielle Nguyen, MSN, APRN, FNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"9ef60263-d504-5e62-a1d5-6aeb8934a3ad\",\"type\":\"Surgical Consent\",\"date\":\"2026-04-04\",\"author\":\"Matthew Kim, FNP-BC\",\"text\":\"Electronic consent obtained and signed by patient for procedure.\"},{\"doc_id\":\"88771797-1903-542a-b365-ab9a048d823d\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-04-06\",\"author\":\"Lauren Brooks, APRN, FNP-C\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "d4783f1e-b314-5e01-96f5-aac87f80ab2d"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "c81e6e54-3dc7-5eb5-84e9-d46380a91b6a"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "9ef60263-d504-5e62-a1d5-6aeb8934a3ad"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "88771797-1903-542a-b365-ab9a048d823d"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"3b9a681b-b9d4-57ae-88a7-e5cd84ac06cb\",\"type\":\"Imported: H/P (H&P) [PDF]\",\"date\":\"2026-04-01\",\"author\":\"Emily Adams, APRN\",\"text\":\"H&P note: assessment and plan documented with procedure readiness. Procedure date target: 2026-04-11.\"},{\"doc_id\":\"19b4a81e-2db4-518e-8439-6a401eb0be50\",\"type\":\"Pre-op Hist & Phys (H&P) - signed\",\"date\":\"2026-03-07\",\"author\":\"Jessica Johnson, NP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"4ec27afa-d10c-589f-a28a-275fc0bc52dd\",\"type\":\"Procedure Consent Form\",\"date\":\"2026-04-05\",\"author\":\"Emily Brooks, DNP, FNP-BC\",\"text\":\"Patient reviewed risks/benefits and signed surgical consent.\"},{\"doc_id\":\"9a8936fe-1125-50e6-9232-5bd863853ff7\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-04-07\",\"author\":\"Anjali Stein, NP-C\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "3b9a681b-b9d4-57ae-88a7-e5cd84ac06cb"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "19b4a81e-2db4-518e-8439-6a401eb0be50"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "4ec27afa-d10c-589f-a28a-275fc0bc52dd"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "9a8936fe-1125-50e6-9232-5bd863853ff7"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"db4869a7-8be8-55bd-b5ac-467559526033\",\"type\":\"History & Physical (H&P)\",\"date\":\"2026-04-03\",\"author\":\"Courtney Park, APRN\",\"text\":\"H&P completed; patient reviewed in pre-anesthesia clinic. Procedure date target: 2026-04-13.\"},{\"doc_id\":\"3d12d5d2-c688-5bc8-8285-76e45b50e047\",\"type\":\"PREOP - Preoperative History & Physical (H&P)\",\"date\":\"2026-03-13\",\"author\":\"Sarah Nguyen, MSN, APRN, FNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"76044632-aff2-5b76-865f-0ec1d49e6574\",\"type\":\"Pre-op Consent Discussion\",\"date\":\"2026-04-07\",\"author\":\"Sarah M. Carter, MD\",\"text\":\"Consent obtained; signature on file.\"},{\"doc_id\":\"4e124e5e-7eda-5094-8e14-d95e2652b4d3\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-04-09\",\"author\":\"Olivia Adams, FNP-BC\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "db4869a7-8be8-55bd-b5ac-467559526033"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "3d12d5d2-c688-5bc8-8285-76e45b50e047"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "76044632-aff2-5b76-865f-0ec1d49e6574"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "4e124e5e-7eda-5094-8e14-d95e2652b4d3"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"b63b60c2-127c-56fa-ad73-2a8c2ed20bc0\",\"type\":\"Pre-op Preoperative History & Physical (H&P) (scanned)\",\"date\":\"2026-04-04\",\"author\":\"Courtney S. Rodriguez, APRN\",\"text\":\"Pre-op H and P documented with interval history and exam. Procedure date target: 2026-04-14.\"},{\"doc_id\":\"e1e7b369-462c-522f-ac6c-fdd809682ed2\",\"type\":\"Scanned Initial H&P\",\"date\":\"2026-03-13\",\"author\":\"Stephanie Rivera, NP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"e3e3b033-cf69-5e5e-8df0-8f15d580ed94\",\"type\":\"Consent Counseling Note\",\"date\":\"2026-04-08\",\"author\":\"Lauren Y. Murphy, PMHNP-BC\",\"text\":\"Unsigned consent noted; signature not yet on file.\"},{\"doc_id\":\"6edb79ad-df46-5116-9d09-6732eed8a573\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-04-10\",\"author\":\"Daniel Carter, APRN, FNP-C\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "b63b60c2-127c-56fa-ad73-2a8c2ed20bc0"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "e1e7b369-462c-522f-ac6c-fdd809682ed2"
+      },
+      {
+        "type": "UNSIGNED_SURGICAL_CONSENT",
+        "doc_id": "e3e3b033-cf69-5e5e-8df0-8f15d580ed94"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "6edb79ad-df46-5116-9d09-6732eed8a573"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"80ac0f9f-1d56-5d6c-97a1-ad6327cfa1ef\",\"type\":\"Preop Initial H&P (external)\",\"date\":\"2026-02-19\",\"author\":\"Kevin F. Sullivan, PMHNP-BC\",\"text\":\"HPI: pre-op evaluation. PMH reviewed. ROS negative. PE documented. Procedure date target: 2026-03-01.\"},{\"doc_id\":\"f033f25b-d0da-518b-8b6c-a8b2828a68c1\",\"type\":\"Imported: Surgical H&P (scanned)\",\"date\":\"2026-01-27\",\"author\":\"Christopher M. Ramirez, MD\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"08bef387-10c9-53db-bf2d-c7d577f55c36\",\"type\":\"Procedure Consent Packet\",\"date\":\"2026-02-23\",\"author\":\"Megan M. Brown, DO\",\"text\":\"Electronic consent obtained and signed by patient for procedure.\"},{\"doc_id\":\"c6a22efe-478b-58ec-8d3d-1a388931cde6\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-02-25\",\"author\":\"Stephanie L. Brown, FNP-C\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "80ac0f9f-1d56-5d6c-97a1-ad6327cfa1ef"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "f033f25b-d0da-518b-8b6c-a8b2828a68c1"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "08bef387-10c9-53db-bf2d-c7d577f55c36"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "c6a22efe-478b-58ec-8d3d-1a388931cde6"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"2c71b995-ec5c-5f5d-98a0-c4bb95810260\",\"type\":\"Scanned Outpatient H&P [PDF]\",\"date\":\"2026-02-21\",\"author\":\"Laura P. Chen, NP-C\",\"text\":\"H&P note: assessment and plan documented with procedure readiness. Procedure date target: 2026-03-03.\"},{\"doc_id\":\"7fb1643c-e8c3-5404-9eee-317e3ca494d0\",\"type\":\"Clinic H&P - signed\",\"date\":\"2026-01-27\",\"author\":\"Rachel A. Williams, MSN, NP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"9662bab0-a1af-5ded-8d92-ff1c430ec24c\",\"type\":\"Consent - Elective Procedure\",\"date\":\"2026-02-25\",\"author\":\"Rachel I. Moore, APRN\",\"text\":\"Signed consent scanned and verified before scheduling.\"},{\"doc_id\":\"3157bf54-3877-55e3-bd50-a2a25aba56d2\",\"type\":\"Clinic Follow-up Note\",\"date\":\"2026-02-27\",\"author\":\"Brittany Johnson, NP-C\",\"text\":\"Routine clinic follow-up note with no additional surgical clearance decisions.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "2c71b995-ec5c-5f5d-98a0-c4bb95810260"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "7fb1643c-e8c3-5404-9eee-317e3ca494d0"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "9662bab0-a1af-5ded-8d92-ff1c430ec24c"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "3157bf54-3877-55e3-bd50-a2a25aba56d2"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"6e7e7706-6b5a-5515-b89e-710a61cc942f\",\"type\":\"Imported: Clinic H&P\",\"date\":\"2026-01-18\",\"author\":\"Andrew P. Carter, MSN, NP-C\",\"text\":\"HISTORY AND PHYSICAL: pre-op evaluation complete for planned procedure. Procedure date target: 2026-03-04.\"},{\"doc_id\":\"64dc8cfb-1ac0-545c-bf38-5d5ff21259a0\",\"type\":\"Pre-op Pre-op Evaluation [PDF]\",\"date\":\"2025-12-29\",\"author\":\"Alexis Ramirez, MSN, APRN, FNP-C\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"82c13773-6176-5871-b7a6-c963ab1c2f95\",\"type\":\"Surgical Consent\",\"date\":\"2026-02-26\",\"author\":\"Amanda U. Thompson, MSN, NP-C\",\"text\":\"Consent obtained; signature on file.\"},{\"doc_id\":\"54f61c78-6d38-532a-a803-154689d052cc\",\"type\":\"Pre-op Nursing Intake\",\"date\":\"2026-02-28\",\"author\":\"Matthew O. Thompson, MSN, APRN, FNP-C\",\"text\":\"Nursing intake confirms home medications and fasting instructions were reviewed.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "6e7e7706-6b5a-5515-b89e-710a61cc942f"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "64dc8cfb-1ac0-545c-bf38-5d5ff21259a0"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "82c13773-6176-5871-b7a6-c963ab1c2f95"
+      },
+      {
+        "type": "CLINIC_NOTE",
+        "doc_id": "54f61c78-6d38-532a-a803-154689d052cc"
+      }
+    ]
+  ],
+  [
+    "[{\"doc_id\":\"4a7c1add-92b2-5755-baab-c7937b861206\",\"type\":\"H&P Update\",\"date\":\"2026-02-23\",\"author\":\"Andrew N. Sullivan, MSN, APRN, FNP-C\",\"text\":\"H&P completed; patient reviewed in pre-anesthesia clinic. Procedure date target: 2026-03-05.\"},{\"doc_id\":\"88aee908-9de5-519e-a153-7b3da9de7c03\",\"type\":\"Preop History and Physical\",\"date\":\"2026-02-02\",\"author\":\"Nicole R. Kim, FNP-BC\",\"text\":\"Prior pre-op H&P retained for longitudinal chart context.\"},{\"doc_id\":\"a470e170-36ee-5b63-b18f-2397381cdc6d\",\"type\":\"Procedure Consent Form\",\"date\":\"2026-02-27\",\"author\":\"Anjali Stein, FNP-BC\",\"text\":\"Consent obtained and signed; documentation completed.\"},{\"doc_id\":\"388b4d5c-3f4a-5c05-803b-809ee465faa7\",\"type\":\"Anesthesia Pre-Assessment\",\"date\":\"2026-03-01\",\"author\":\"Kevin Desai, MSN, APRN, FNP-C\",\"text\":\"Anesthesia screening completed; airway and social history documented.\"}]",
+    [
+      {
+        "type": "H&P",
+        "doc_id": "4a7c1add-92b2-5755-baab-c7937b861206"
+      },
+      {
+        "type": "H&P",
+        "doc_id": "88aee908-9de5-519e-a153-7b3da9de7c03"
+      },
+      {
+        "type": "SIGNED_SURGICAL_CONSENT",
+        "doc_id": "a470e170-36ee-5b63-b18f-2397381cdc6d"
+      },
+      {
+        "type": "ANESTHESIA_EVAL",
+        "doc_id": "388b4d5c-3f4a-5c05-803b-809ee465faa7"
+      }
+    ]
+  ]
+]

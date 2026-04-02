@@ -10,6 +10,7 @@
     "test": "jest"
   },
   "dependencies": {
+    "dayjs": "^1.11.20",
     "openai": "^6.33.0",
     "p-limit": "^2.3.0",
     "zod": "^4.3.6"

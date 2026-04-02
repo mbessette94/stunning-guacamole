@@ -25,15 +25,16 @@ export class TemperatureRule implements RuleEngine {
       };
     }
 
-    if (latestTemp.value_f >= MAX_TEMP_F) {
+    if (Number(latestTemp.value_f) >= MAX_TEMP_F) {
+      const index = input.vitals.indexOf(latestTemp);
       return {
         decision: 'NOT_CLEARED',
         issues: [
           {
             ...IssueParts.TEMP_EXCLUSION,
             evidence: {
-              source: 'vitals',
-              details: `latest temperature value_f=${latestTemp.value_f}; threshold is ${MAX_TEMP_F}`,
+              source: `vitals[${index}]`,
+              details: `latest temperature value_f=${latestTemp.value_f}; threshold is > ${MAX_TEMP_F}`,
             },
           },
         ],

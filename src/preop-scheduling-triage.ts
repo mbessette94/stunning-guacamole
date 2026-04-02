@@ -1,11 +1,12 @@
 import { RequiredDocumentationRule } from './01-required-documentation.rule';
-import { RequiredPreoperativeTestingRule } from './02-required-preoperative-testing.rule';
+import { RequiredPreoperativeCbcTestingRule } from './02a-required-preoperative-testing-cbc.rule';
+import { RequiredPreoperativeCmpTestingRule } from './02b-required-preoperative-testing-cmp.rule';
 import { AnticoagulationManagementRule } from './03-anticoagulation-managment.rule';
 import { BloodPressureRule } from './04a-blood-pressure.rule';
 import { TemperatureRule } from './04b-temperature.rule';
 import { AntiCoagulantService } from './anti-coagulant.service';
 import { OpenAiClient } from './open-ai.client';
-import { Output, RuleEngine, SubmissionSchema } from './types';
+import { IssueParts, Output, RuleEngine, SubmissionSchema } from './types';
 
 export class PreopSchedulingTriage {
   private readonly rules: RuleEngine[];
@@ -16,7 +17,8 @@ export class PreopSchedulingTriage {
   ) {
     this.rules = [
       new RequiredDocumentationRule(this.openAiClient),
-      new RequiredPreoperativeTestingRule(),
+      new RequiredPreoperativeCbcTestingRule(),
+      new RequiredPreoperativeCmpTestingRule(),
       new AnticoagulationManagementRule(this.openAiClient, this.anticoagulantService),
       new BloodPressureRule(),
       new TemperatureRule(),
@@ -31,8 +33,10 @@ export class PreopSchedulingTriage {
     const isNotCleared = results.some((result) => result.decision === 'NOT_CLEARED');
     const isNeedsFollowUp = results.some((result) => result.decision === 'NEEDS_FOLLOW_UP');
 
-    if (!isNotCleared || !isNeedsFollowUp) {
-      const issues = [...new Map(results.flatMap((r) => r.issues).map((issue) => [issue.category, issue])).values()];
+    if (isNotCleared || isNeedsFollowUp) {
+      const issues = [
+        ...new Map(results.flatMap((r) => r.issues).map((issue) => [`${issue.category}: ${issue.description}`, issue])).values(),
+      ];
       return {
         decision: isNotCleared ? 'NOT_CLEARED' : 'NEEDS_FOLLOW_UP',
         issues,
@@ -43,7 +47,7 @@ export class PreopSchedulingTriage {
     return {
       decision: 'READY',
       issues: [],
-      explanation: 'The case is ready for scheduling. No issues detected.',
+      explanation: IssueParts.ALL_CHECKS_PASSED.description,
     };
   }
 }

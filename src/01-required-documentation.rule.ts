@@ -1,3 +1,4 @@
+import dayjs from 'dayjs';
 import { OpenAiClient } from './open-ai.client';
 import { IssueParts, RuleEngine, RuleEngineOutput, Submission } from './types';
 
@@ -22,8 +23,8 @@ export class RequiredDocumentationRule implements RuleEngine {
       };
     }
 
-    const documents = await this.openAiClient.determineDocumentTypes(input.documents);
-    const hAndPDoc = documents.filter((doc) => doc.type === 'H&P');
+    const documentTypes = await this.openAiClient.determineDocumentTypes(input.documents);
+    const hAndPDoc = documentTypes.filter((doc) => doc.type === 'H&P');
 
     if (!hAndPDoc.length) {
       return {
@@ -41,39 +42,36 @@ export class RequiredDocumentationRule implements RuleEngine {
     }
 
     const hAndPDocIds = hAndPDoc.map((doc) => doc.doc_id);
-    const hAndPDocs = input.documents.filter((doc) => hAndPDocIds.includes(doc.doc_id));
+    const latestHPDoc = input.documents
+      .filter((doc) => hAndPDocIds.includes(doc.doc_id))
+      .toSorted((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())[0];
 
-    const latestHPDate = hAndPDocs.reduce((latest, doc) => {
-      const docDate = new Date(doc.date);
-      return docDate > latest ? docDate : latest;
-    }, new Date(0));
-
-    const procedureDateObj = new Date(procedureDate);
-    const daysDifference = Math.floor((procedureDateObj.getTime() - latestHPDate.getTime()) / (1000 * 3600 * 24));
+    const daysDifference = Math.abs(dayjs(procedureDate).diff(dayjs(latestHPDoc.date), 'day'));
 
     if (daysDifference > 30) {
+      const idx = input.documents.indexOf(latestHPDoc);
       return {
         decision: 'NEEDS_FOLLOW_UP',
         issues: [
           {
             ...IssueParts.HP_OUTSIDE_WINDOW,
             evidence: {
-              source: 'documents',
-              details: `H&P date ${latestHPDate.toISOString().split('T')[0]} vs procedure_date ${procedureDate} (${daysDifference} days prior; must be within 30)`,
+              source: `documents[${idx}]`,
+              details: `H&P date ${latestHPDoc.date} vs procedure_date ${procedureDate} (${daysDifference} days prior; must be within 30)`,
             },
           },
         ],
       };
     }
 
-    if (input.documents.some((doc) => doc.type === 'SIGNED_SURGICAL_CONSENT')) {
+    if (documentTypes.some((doc) => doc.type === 'SIGNED_SURGICAL_CONSENT')) {
       return {
         decision: 'READY',
         issues: [],
       };
     }
 
-    const indexOfUnsignedConsent = input.documents.findIndex((doc) => doc.type === 'UNSIGNED_SURGICAL_CONSENT');
+    const indexOfUnsignedConsent = documentTypes.findIndex((doc) => doc.type === 'UNSIGNED_SURGICAL_CONSENT');
     if (indexOfUnsignedConsent !== -1) {
       return {
         decision: 'NEEDS_FOLLOW_UP',
@@ -96,7 +94,7 @@ export class RequiredDocumentationRule implements RuleEngine {
           ...IssueParts.CONSENT_MISSING,
           evidence: {
             source: 'documents',
-            details: 'No Consent document found',
+            details: 'No Surgical Consent document found',
           },
         },
       ],
