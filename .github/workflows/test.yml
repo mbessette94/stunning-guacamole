@@ -28,3 +28,4 @@ jobs:
         run: npm run test
         env:
           OPENAI_RESULT_CACHE: true
+          OPEN_AI_KEY: "noop" # Use a dummy value since we are caching results and won't actually call the OpenAI API during tests
